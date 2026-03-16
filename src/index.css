@@ -1,13 +1,91 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+body{
+  margin:0;
+  font-family:'Great Vibes';
+  background:linear-gradient(to bottom,#f8fbff,#ffffff);
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+h1{
+  font-family:'Great Vibes';
+  font-size:20px;
+  color:rgb(26, 79, 163);
+}
+
+h2{
+  font-family: 'Great Vibes';
+  color:rgb(26, 79, 163);
+
+}
+h3{
+  font-family: 'Great Vibes';
+  color:lightblue;
+}
+
+section{
+  padding:80px 20px;
+  color: darkgreen;
+}
+img{
+  width:100%;
+  border-radius:10px;
+  transition:0.4s;
+}
+
+img:hover{
+  transform:scale(1.05);
+}
+.gallery-container{
+  display:grid;
+  grid-template-columns: repeat(4,1fr);
+  gap:25px;
+  margin-top:40px;
+}
+
+.event-card{
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+  text-align:center;
+  transition:0.4s;
+  color: darkgreen;
+  background-color: darkgreen;
+}
+
+.event-card img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+}
+
+.event-card h3{
+  padding:15px;
+}
+
+.event-card:hover{
+  transform:translateY(-8px);
+}
+
+
+@keyframes fall{
+  0%{
+    transform:translateY(-50px);
+  }
+
+  100%{
+    transform:translateY(110vh);
+  }
+}
+@media (max-width:900px){
+
+  .gallery-container{
+    grid-template-columns: repeat(2,1fr);
+  }
+
+}
+
+@media (max-width:500px){
+
+  .gallery-container{
+    grid-template-columns: 1fr;
+  }
+
 }
